@@ -1,5 +1,5 @@
-import React
-import { API_URL } from '../api';, { useState } from 'react';
+import React, { useState } from 'react';
+import { API_URL } from '../api';
 import { Link, useNavigate } from 'react-router-dom';
 import Background from './Background';
 import pokeBallImg from '../assets/IMG/PokeBall IMG.png';
@@ -20,7 +20,7 @@ export default function LoginPage() {
     setError('');
 
     try {
-      const response = await fetch(${API_URL}/auth/login', {
+      const response = await fetch(`${API_URL}/auth/login`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         credentials: 'include',

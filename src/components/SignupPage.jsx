@@ -1,5 +1,5 @@
-import React
-import { API_URL } from '../api';, { useState } from 'react';
+import React, { useState } from 'react';
+import { API_URL } from '../api';
 import { Link, useNavigate } from 'react-router-dom';
 import Background from './Background';
 import pokeBallImg from '../assets/IMG/PokeBall IMG.png';
@@ -21,7 +21,7 @@ export default function SignupPage() {
     setError('');
 
     try {
-      const response = await fetch(${API_URL}/auth/register', {
+      const response = await fetch(`${API_URL}/auth/register`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ name, email, password }),

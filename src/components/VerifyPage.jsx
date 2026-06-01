@@ -1,5 +1,5 @@
-import React
-import { API_URL } from '../api';, { useState, useEffect, useRef } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
+import { API_URL } from '../api';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import Background from './Background';
 import pokeBallImg from '../assets/IMG/PokeBall IMG.png';
@@ -81,7 +81,7 @@ export default function VerifyPage() {
     setError('');
 
     try {
-      const response = await fetch(${API_URL}/auth/verify', {
+      const response = await fetch(`${API_URL}/auth/verify`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ email, otp: code }),
@@ -107,7 +107,7 @@ export default function VerifyPage() {
     if (timer > 0) return;
     
     try {
-      const response = await fetch(${API_URL}/auth/resend-otp', {
+      const response = await fetch(`${API_URL}/auth/resend-otp`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ email }),
